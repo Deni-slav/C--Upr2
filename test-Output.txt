@@ -1,0 +1,39 @@
+=== Упражнение №2 – Меню ===
+1) Географски координати -> JSON (input1.txt -> locations.json)
+2) Телефонни контакти -> XML (input2.txt -> contacts.xml)
+3) Четене на .dae/.xml връзки -> JSON граф (input3.dae -> graph.json)
+0) Изход
+Избери опция: 0
+
+C:\Users\I748232\Documents\Vs Code\UPR2_FilesAndData>dotnet run
+
+=== Упражнение №2 – Меню ===
+1) Географски координати -> JSON (input-01.txt -> locations.json)
+2) Телефонни контакти -> XML (input-02.txt -> contacts.xml)
+3) Четене на .dae/.xml връзки -> JSON граф (input-03.dae -> graph.json)
+0) Изход
+Избери опция: 1
+Записах locations.json. Копирай съдържанието и го сложи в google-maps.html в променливата locations[].
+
+=== Упражнение №2 – Меню ===
+1) Географски координати -> JSON (input-01.txt -> locations.json)
+2) Телефонни контакти -> XML (input-02.txt -> contacts.xml)
+3) Четене на .dae/.xml връзки -> JSON граф (input-03.dae -> graph.json)
+0) Изход
+Избери опция: 2
+⚠ Грешка: Няма валиден телефон в ред: Иван      608310
+
+=== Упражнение №2 – Меню ===
+1) Географски координати -> JSON (input-01.txt -> locations.json)
+2) Телефонни контакти -> XML (input-02.txt -> contacts.xml)
+3) Четене на .dae/.xml връзки -> JSON граф (input-03.dae -> graph.json)
+0) Изход
+Избери опция: 3
+ Записах graph.json (списък от връзки Attr „#id“ между тагове).
+
+=== Упражнение №2 – Меню ===
+1) Географски координати -> JSON (input-01.txt -> locations.json)
+2) Телефонни контакти -> XML (input-02.txt -> contacts.xml)
+3) Четене на .dae/.xml връзки -> JSON граф (input-03.dae -> graph.json)
+0) Изход
+Избери опция:

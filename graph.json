@@ -1,0 +1,198 @@
+[
+  {
+    "FromTag": "instance_effect",
+    "FromId": null,
+    "Attr": "url",
+    "ToTag": "effect",
+    "ToId": "ColorEffectR87G120B204"
+  },
+  {
+    "FromTag": "instance_effect",
+    "FromId": null,
+    "Attr": "url",
+    "ToTag": "effect",
+    "ToId": "Material__26__Plane001_"
+  },
+  {
+    "FromTag": "instance_effect",
+    "FromId": null,
+    "Attr": "url",
+    "ToTag": "effect",
+    "ToId": "Material__25__Box001_"
+  },
+  {
+    "FromTag": "accessor",
+    "FromId": null,
+    "Attr": "source",
+    "ToTag": "float_array",
+    "ToId": "geom-Plane001-positions-array"
+  },
+  {
+    "FromTag": "accessor",
+    "FromId": null,
+    "Attr": "source",
+    "ToTag": "float_array",
+    "ToId": "geom-Plane001-normals-array"
+  },
+  {
+    "FromTag": "accessor",
+    "FromId": null,
+    "Attr": "source",
+    "ToTag": "float_array",
+    "ToId": "geom-Plane001-map1-array"
+  },
+  {
+    "FromTag": "accessor",
+    "FromId": null,
+    "Attr": "source",
+    "ToTag": "float_array",
+    "ToId": "geom-Plane001-map2-array"
+  },
+  {
+    "FromTag": "input",
+    "FromId": null,
+    "Attr": "source",
+    "ToTag": "source",
+    "ToId": "geom-Plane001-positions"
+  },
+  {
+    "FromTag": "input",
+    "FromId": null,
+    "Attr": "source",
+    "ToTag": "vertices",
+    "ToId": "geom-Plane001-vertices"
+  },
+  {
+    "FromTag": "input",
+    "FromId": null,
+    "Attr": "source",
+    "ToTag": "source",
+    "ToId": "geom-Plane001-normals"
+  },
+  {
+    "FromTag": "input",
+    "FromId": null,
+    "Attr": "source",
+    "ToTag": "source",
+    "ToId": "geom-Plane001-map1"
+  },
+  {
+    "FromTag": "input",
+    "FromId": null,
+    "Attr": "source",
+    "ToTag": "source",
+    "ToId": "geom-Plane001-map2"
+  },
+  {
+    "FromTag": "accessor",
+    "FromId": null,
+    "Attr": "source",
+    "ToTag": "float_array",
+    "ToId": "geom-Box001-positions-array"
+  },
+  {
+    "FromTag": "accessor",
+    "FromId": null,
+    "Attr": "source",
+    "ToTag": "float_array",
+    "ToId": "geom-Box001-normals-array"
+  },
+  {
+    "FromTag": "accessor",
+    "FromId": null,
+    "Attr": "source",
+    "ToTag": "float_array",
+    "ToId": "geom-Box001-map1-array"
+  },
+  {
+    "FromTag": "accessor",
+    "FromId": null,
+    "Attr": "source",
+    "ToTag": "float_array",
+    "ToId": "geom-Box001-map2-array"
+  },
+  {
+    "FromTag": "input",
+    "FromId": null,
+    "Attr": "source",
+    "ToTag": "source",
+    "ToId": "geom-Box001-positions"
+  },
+  {
+    "FromTag": "input",
+    "FromId": null,
+    "Attr": "source",
+    "ToTag": "vertices",
+    "ToId": "geom-Box001-vertices"
+  },
+  {
+    "FromTag": "input",
+    "FromId": null,
+    "Attr": "source",
+    "ToTag": "source",
+    "ToId": "geom-Box001-normals"
+  },
+  {
+    "FromTag": "input",
+    "FromId": null,
+    "Attr": "source",
+    "ToTag": "source",
+    "ToId": "geom-Box001-map1"
+  },
+  {
+    "FromTag": "input",
+    "FromId": null,
+    "Attr": "source",
+    "ToTag": "source",
+    "ToId": "geom-Box001-map2"
+  },
+  {
+    "FromTag": "instance_light",
+    "FromId": null,
+    "Attr": "url",
+    "ToTag": "light",
+    "ToId": "EnvironmentAmbientLight"
+  },
+  {
+    "FromTag": "instance_geometry",
+    "FromId": null,
+    "Attr": "url",
+    "ToTag": "geometry",
+    "ToId": "geom-Plane001"
+  },
+  {
+    "FromTag": "instance_material",
+    "FromId": null,
+    "Attr": "target",
+    "ToTag": "material",
+    "ToId": "Material__26__Plane001_-material"
+  },
+  {
+    "FromTag": "instance_geometry",
+    "FromId": null,
+    "Attr": "url",
+    "ToTag": "geometry",
+    "ToId": "geom-Box001"
+  },
+  {
+    "FromTag": "instance_material",
+    "FromId": null,
+    "Attr": "target",
+    "ToTag": "material",
+    "ToId": "Material__25__Box001_-material"
+  },
+  {
+    "FromTag": "instance_camera",
+    "FromId": null,
+    "Attr": "url",
+    "ToTag": "camera",
+    "ToId": "PhysCamera001-camera"
+  },
+  {
+    "FromTag": "instance_visual_scene",
+    "FromId": null,
+    "Attr": "url",
+    "ToTag": "visual_scene",
+    "ToId": "MaxScene"
+  }
+]
